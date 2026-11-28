@@ -10,7 +10,7 @@ This portfolio contains machine learning projects completed as part of a practic
 
 ## Projects
 
-### Task 2 – California Housing Price Prediction
+###  California Housing Price Prediction
 
 **Objective:** Predict median house values using supervised regression algorithms.
 
@@ -27,7 +27,7 @@ This portfolio contains machine learning projects completed as part of a practic
 
 [View Task 2](./Task-2-California-Housing-Regression/)
 
-### Task 3 – CIFAR-10 CNN Image Classification
+###  CIFAR-10 CNN Image Classification
 
 **Objective:** Develop a Convolutional Neural Network for multi-class image classification using the CIFAR-10 dataset.
 
@@ -44,7 +44,7 @@ This portfolio contains machine learning projects completed as part of a practic
 
 [View Task 3](./Task-3-CIFAR10-CNN-Classification/)
 
-### Task 4 – Clinical Disease Prediction
+###  Clinical Disease Prediction
 
 **Objective:** Develop a machine learning classification pipeline for diabetes prediction using clinical features.
 
