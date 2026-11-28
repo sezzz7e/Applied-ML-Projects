@@ -92,9 +92,9 @@ This portfolio contains machine learning projects completed as part of a practic
 ```text
 Applied-ML-Projects/
 ├── README.md
-├── Task-2-California-Housing-Regression/
-├── Task-3-CIFAR10-CNN-Classification/
-└── Task-4-Clinical-Disease-Prediction/
+├── California-Housing-Regression/
+├── CIFAR10-CNN-Classification/
+└── Clinical-Disease-Prediction/
 ```
 
 ## How to Use
