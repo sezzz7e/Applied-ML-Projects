@@ -25,7 +25,6 @@ This portfolio contains machine learning projects completed as part of a practic
 
 **Best result:** Linear Regression achieved an R² score of 0.625734 and RMSE of 70,031.49.
 
-[View Task 2](./Task-2-California-Housing-Regression/)
 
 ###  CIFAR-10 CNN Image Classification
 
@@ -42,7 +41,7 @@ This portfolio contains machine learning projects completed as part of a practic
 
 **Dataset:** CIFAR-10, containing 10 image classes.
 
-[View Task 3](./Task-3-CIFAR10-CNN-Classification/)
+
 
 ###  Clinical Disease Prediction
 
@@ -72,7 +71,7 @@ This portfolio contains machine learning projects completed as part of a practic
 - F1 Score: 66.67%
 - ROC-AUC: 79.31%
 
-[View Task 4](./Task-4-Clinical-Disease-Prediction/)
+
 
 ## Technologies Used
 
