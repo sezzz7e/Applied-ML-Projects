@@ -1,0 +1,2 @@
+Model,Validation Accuracy,Precision,Recall,F1 Score,Validation Loss,Epochs Trained
+CNN,0.1021,0.09999900472099238,0.1021,0.08164309485847604,2.303694009780884,23

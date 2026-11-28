@@ -1,0 +1,12 @@
+{
+    "model": "Convolutional Neural Network",
+    "dataset": "CIFAR-10 from Kaggle",
+    "number_of_classes": 10,
+    "training_images": 40000,
+    "validation_images": 10000,
+    "validation_accuracy": 0.10209999978542328,
+    "validation_loss": 2.303694009780884,
+    "weighted_precision": 0.09999900472099238,
+    "weighted_recall": 0.1021,
+    "weighted_f1_score": 0.08164309485847604
+}

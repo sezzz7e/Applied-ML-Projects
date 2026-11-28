@@ -1,0 +1,18 @@
+{
+    "project": "Clinical Disease Prediction",
+    "dataset": "Pima Indians Diabetes Database",
+    "selected_model": "SVM",
+    "target_column": "Outcome",
+    "input_features": [
+        "Pregnancies",
+        "Glucose",
+        "BloodPressure",
+        "SkinThickness",
+        "Insulin",
+        "BMI",
+        "DiabetesPedigreeFunction",
+        "Age"
+    ],
+    "primary_metric": "Recall",
+    "cross_validation_recall": 0.7853820598006644
+}
